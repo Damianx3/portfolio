@@ -110,6 +110,7 @@ export type PortfolioProject = {
   imageAlt: string;
   images: ProjectImage[];
   githubUrl?: string;
+  liveUrl?: string;
 };
 
 export const projectSlots: PortfolioProject[] = [
@@ -161,6 +162,7 @@ export const projectSlots: PortfolioProject[] = [
     ],
 
     githubUrl: "https://github.com/Damianx3/GridPulse",
+    liveUrl: "https://grid-pulse-three.vercel.app/",
   },
 
   // ==========================================
@@ -201,6 +203,7 @@ export const projectSlots: PortfolioProject[] = [
       "Derecho touchscreen home screen with Translation Mode and Legal Rights Mode",
 
     // Project gallery
+    githubUrl: "https://github.com/Damianx3/Derecho",
     images: [
       {
         src: "/images/Derecho_homescreen.png",

@@ -923,11 +923,17 @@ html[data-theme="light"]
   font-size: 10px;
 }
 
-.project-github-link {
+.project-resource-links {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.project-resource-links a {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  margin-top: 24px;
 
   color: var(--green);
   font-size: 12px;
