@@ -152,17 +152,22 @@ export default function ProjectsPage() {
                   ))}
                 </div>
 
-                {project.githubUrl && (
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="project-github-link"
-                  >
-                    <GithubIcon size={17} />
-                    View source code
-                    <ArrowUpRight size={14} />
-                  </a>
+                {(project.liveUrl || project.githubUrl) && (
+                  <div className="project-resource-links">
+                    {project.liveUrl && (
+                      <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+                        Live dashboard
+                        <ArrowUpRight size={14} />
+                      </a>
+                    )}
+                    {project.githubUrl && (
+                      <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
+                        <GithubIcon size={17} />
+                        View source code
+                        <ArrowUpRight size={14} />
+                      </a>
+                    )}
+                  </div>
                 )}
               </aside>
             </div>
